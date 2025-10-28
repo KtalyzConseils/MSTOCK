@@ -1,0 +1,15 @@
+Fichier à Toucher pour le travail :
+
+- SellPosController.php
+- Retrouver les tables nécessaires, leurs modèles
+
+cash_registers, cash_register_transactions, transactions. 
+
+Revoir le système de validation et autres.
+
+- Continuer la lecture du code du fichier SellPosController.php précisement la fonction store.
+et voir la variable $input et son fonctionnement. 
+
+- Hypothèse du moment : problème dû à $input['status'] != 'final'
+
+A faire : obtenir un nouveau token pour l'API d'Emecef. 
